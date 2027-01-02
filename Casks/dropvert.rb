@@ -1,6 +1,6 @@
 cask "dropvert" do
-  version "0.1.0"
-  sha256 "2416243e6f8b05763285d138cd5d84874aeb493c4994e8bfcc794419ae9e8e73"
+  version "0.1.1"
+  sha256 "e848023ab2eebf3d8a3ce0dfb802c6748d4c3682211b1525b3cee12edcc4155e"
 
   url "https://github.com/Suemura/dropvert/archive/refs/tags/v#{version}.tar.gz"
   name "Dropvert"
